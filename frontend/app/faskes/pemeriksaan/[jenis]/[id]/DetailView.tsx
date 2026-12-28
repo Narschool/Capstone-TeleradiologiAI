@@ -188,7 +188,7 @@ export default function DetailView({ exam, examLabel, href }: { exam: Exam; exam
                 <span className={label}>Safety Gate — Kualitas Citra</span>
                 <div
                   role="alert"
-                  className="flex flex-col gap-2 rounded-md border border-[#b91c1c] bg-[#fef2f2] p-3 text-[#7f1d1d]"
+                  className="flex flex-col gap-2 rounded-md border border-[#fecaca] bg-[#fef2f2] p-3 text-[#7f1d1d]"
                 >
                   <div className="flex items-start gap-2">
                     <AlertCircle className="mt-0.5 size-4 shrink-0 text-[#b91c1c]" />
@@ -212,7 +212,7 @@ export default function DetailView({ exam, examLabel, href }: { exam: Exam; exam
                 <span className={label}>Safety Gate — Status Analisis</span>
                 <div
                   role="alert"
-                  className="flex flex-col gap-1.5 rounded-md border border-[#b91c1c] bg-[#fef2f2] p-3 text-[#7f1d1d]"
+                  className="flex flex-col gap-1.5 rounded-md border border-[#fecaca] bg-[#fef2f2] p-3 text-[#7f1d1d]"
                 >
                   <div className="flex items-center gap-2">
                     <AlertCircle className="size-4 shrink-0 text-[#b91c1c]" />
@@ -230,7 +230,7 @@ export default function DetailView({ exam, examLabel, href }: { exam: Exam; exam
                 <span className={label}>Hasil Analisis AI — Safety Gate</span>
                 <div
                   role="status"
-                  className="flex flex-col gap-1.5 rounded-md border border-secondary-700 bg-secondary-100 p-3 text-secondary-1000"
+                  className="flex flex-col gap-1.5 rounded-md border border-secondary-300 bg-secondary-100 p-3 text-secondary-1000"
                 >
                   <div className="flex items-center justify-between gap-2">
                     <span className="flex items-center gap-1.5 text-b3 font-bold">
@@ -304,7 +304,7 @@ export default function DetailView({ exam, examLabel, href }: { exam: Exam; exam
             type="button"
             disabled={retaking}
             onClick={() => retakeInputRef.current?.click()}
-            className="flex flex-1 cursor-pointer items-center justify-center gap-2 rounded-md border border-[#991b1b] bg-[#b91c1c] px-4 py-2 text-b3 font-bold text-neutral-100 transition-colors hover:bg-[#991b1b] disabled:cursor-not-allowed disabled:opacity-60 @md:w-[220px] @md:flex-none"
+            className="flex flex-1 cursor-pointer items-center justify-center gap-2 rounded-md bg-[#b91c1c] px-4 py-2 text-b3 font-bold text-neutral-100 transition-colors hover:bg-[#991b1b] disabled:cursor-not-allowed disabled:opacity-60 @md:w-[220px] @md:flex-none"
           >
             <UploadCloud className="size-4" />
             {retaking ? "Mengunggah..." : "Unggah Ulang Citra"}
@@ -326,7 +326,7 @@ export default function DetailView({ exam, examLabel, href }: { exam: Exam; exam
             type="button"
             disabled={retrying}
             onClick={handleRetryAnalyze}
-            className="flex flex-1 cursor-pointer items-center justify-center gap-2 rounded-md border border-[#991b1b] bg-[#b91c1c] px-4 py-2 text-b3 font-bold text-neutral-100 transition-colors hover:bg-[#991b1b] disabled:cursor-not-allowed disabled:opacity-60 @md:w-[196px] @md:flex-none"
+            className="flex flex-1 cursor-pointer items-center justify-center gap-2 rounded-md bg-[#b91c1c] px-4 py-2 text-b3 font-bold text-neutral-100 transition-colors hover:bg-[#991b1b] disabled:cursor-not-allowed disabled:opacity-60 @md:w-[196px] @md:flex-none"
           >
             <RefreshCw className="size-4" />
             {retrying ? "Menganalisis..." : "Coba Analisis Ulang"}
